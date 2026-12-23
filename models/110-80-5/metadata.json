@@ -1,0 +1,11 @@
+{
+  "cas": "110-80-5",
+  "name": "Glycol monoethyl ether",
+  "formula": "C4H10O2",
+  "molgod_url": "https://molgod.org/molecule/110-80-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24708519",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AGlycol_monoethyl_ether-3D-molecular-model-engraved-CAS-110-80-5.stl",
+  "pubchem_cid": 8076,
+  "sha256": "751b13dd4d68e37d251683363f4aee22835e4ba243eaf4ffae3385978a5a3df7",
+  "license": "CC-BY-SA-4.0"
+}

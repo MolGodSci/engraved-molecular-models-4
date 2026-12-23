@@ -1,0 +1,11 @@
+{
+  "cas": "110-86-1",
+  "name": "Pyridine",
+  "formula": "C5H5N",
+  "molgod_url": "https://molgod.org/molecule/110-86-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24708614",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APyridine-3D-molecular-model-engraved-CAS-110-86-1.stl",
+  "pubchem_cid": 1049,
+  "sha256": "f51885e994bebbb0faf07d3a6e0d487c131a125132ba92c5ef73e0a6faf1551d",
+  "license": "CC-BY-SA-4.0"
+}
