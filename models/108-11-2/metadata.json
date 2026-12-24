@@ -1,0 +1,11 @@
+{
+  "cas": "108-11-2",
+  "name": "4-Methyl-2-Pentanol",
+  "formula": "C6H14O",
+  "molgod_url": "https://molgod.org/molecule/108-11-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24550101",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-Methyl-2-Pentanol-3D-molecular-model-engraved-CAS-108-11-2.stl",
+  "pubchem_cid": 7910,
+  "sha256": "08975e3e3930610b179c6e6707218d7f7012e0733a7422de6458143d08cf9d81",
+  "license": "CC-BY-SA-4.0"
+}
