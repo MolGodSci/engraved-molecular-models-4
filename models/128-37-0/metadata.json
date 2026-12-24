@@ -1,0 +1,11 @@
+{
+  "cas": "128-37-0",
+  "name": "2,6-Di-tert-butyl-4-methylphenol",
+  "formula": "C15H24O",
+  "molgod_url": "https://molgod.org/molecule/128-37-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24704495",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2%2C6-Di-tert-butyl-4-methylphenol-3D-molecular-model-engraved-CAS-128-37-0.stl",
+  "pubchem_cid": 31404,
+  "sha256": "99ed5ceb82e83c862956ef028290fe1ed0511600c6421ce0136acce7990c4a56",
+  "license": "CC-BY-SA-4.0"
+}
