@@ -1,0 +1,11 @@
+{
+  "cas": "90-01-7",
+  "name": "Salicyl Alcohol",
+  "formula": "C7H8O2",
+  "molgod_url": "https://molgod.org/molecule/90-01-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25157440",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASalicyl_Alcohol-3D-molecular-model-engraved-CAS-90-01-7.stl",
+  "pubchem_cid": 5146,
+  "sha256": "ab435d55d8021bc226cad06da798e8ca8a10fa2467f353b136972df97a044aca",
+  "license": "CC-BY-SA-4.0"
+}

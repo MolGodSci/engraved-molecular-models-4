@@ -1,0 +1,11 @@
+{
+  "cas": "76469-88-0",
+  "name": "Methyl 4-(cyanomethyl)benzoate",
+  "formula": "C10H9NO2",
+  "molgod_url": "https://molgod.org/molecule/76469-88-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25157419",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_4-%28cyanomethyl%29benzoate-3D-molecular-model-engraved-CAS-76469-88-0.stl",
+  "pubchem_cid": 848548,
+  "sha256": "51cebe7666937fde4f2f5f2761b98b2441dae65ad45c2eb0bd66f907d4192a44",
+  "license": "CC-BY-SA-4.0"
+}

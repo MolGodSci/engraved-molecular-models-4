@@ -1,0 +1,11 @@
+{
+  "cas": "72-18-4",
+  "name": "L-Valine",
+  "formula": "C5H11NO2",
+  "molgod_url": "https://molgod.org/molecule/72-18-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24396981",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AL-Valine-3D-molecular-model-engraved-CAS-72-18-4.stl",
+  "pubchem_cid": 6287,
+  "sha256": "d9f0094432b371e823f378b20bb9fd5e5e4f47762d418c06878507a6992776c7",
+  "license": "CC-BY-SA-4.0"
+}

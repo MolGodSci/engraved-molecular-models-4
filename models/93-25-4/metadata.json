@@ -1,0 +1,11 @@
+{
+  "cas": "93-25-4",
+  "name": "2-Methoxyphenylacetic acid",
+  "formula": "C9H10O3",
+  "molgod_url": "https://molgod.org/molecule/93-25-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25153339",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Methoxyphenylacetic_acid-3D-molecular-model-engraved-CAS-93-25-4.stl",
+  "pubchem_cid": 7134,
+  "sha256": "9b1cd243631071361881a17e104d9612c15229d2e12b045775b6d8dadcd92e6b",
+  "license": "CC-BY-SA-4.0"
+}
