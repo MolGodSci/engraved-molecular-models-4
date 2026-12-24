@@ -1,0 +1,11 @@
+{
+  "cas": "36953-42-1",
+  "name": "3-Bromo-4-chloropyridine",
+  "formula": "C5H3BrClN",
+  "molgod_url": "https://molgod.org/molecule/36953-42-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24891708",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3-Bromo-4-chloropyridine-3D-molecular-model-engraved-CAS-36953-42-1.stl",
+  "pubchem_cid": 817696,
+  "sha256": "f79b8c40ae1bfe610d6130af328961afe9ca11efb6cb2f5fedde3b2dd961bda5",
+  "license": "CC-BY-SA-4.0"
+}

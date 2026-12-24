@@ -1,0 +1,11 @@
+{
+  "cas": "15537-71-0",
+  "name": "N-acetyl-D-penicillamine",
+  "formula": "C7H13NO3S",
+  "molgod_url": "https://molgod.org/molecule/15537-71-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24891733",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AN-acetyl-D-penicillamine-3D-molecular-model-engraved-CAS-15537-71-0.stl",
+  "pubchem_cid": 65532,
+  "sha256": "eaf084e15153a4c30fa9176d865c88562b8243440237ea436e56c4c89c1b5616",
+  "license": "CC-BY-SA-4.0"
+}
