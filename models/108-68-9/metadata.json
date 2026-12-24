@@ -1,0 +1,11 @@
+{
+  "cas": "108-68-9",
+  "name": "3,5-Dimethylphenol",
+  "formula": "C8H10O",
+  "molgod_url": "https://molgod.org/molecule/108-68-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24643903",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3%2C5-Dimethylphenol-3D-molecular-model-engraved-CAS-108-68-9.stl",
+  "pubchem_cid": 7948,
+  "sha256": "806d09c9229ebe1f467a09c643cae22c5c396d537fae7761b6f5f04b5f7845d4",
+  "license": "CC-BY-SA-4.0"
+}

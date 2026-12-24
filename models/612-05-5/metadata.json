@@ -1,0 +1,11 @@
+{
+  "cas": "612-05-5",
+  "name": "Methyl beta-D-xylopyranoside",
+  "formula": "C6H12O5",
+  "molgod_url": "https://molgod.org/molecule/612-05-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25267159",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMethyl_beta-D-xylopyranoside-3D-molecular-model-engraved-CAS-612-05-5.stl",
+  "pubchem_cid": 11768891,
+  "sha256": "ee147768c7292aa6a246bc1d73daf6d4848a26f96e54c56ac64fe18aa9b1c337",
+  "license": "CC-BY-SA-4.0"
+}
