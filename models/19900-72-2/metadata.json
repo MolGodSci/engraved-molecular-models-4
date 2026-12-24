@@ -1,0 +1,11 @@
+{
+  "cas": "19900-72-2",
+  "name": "4,4'-Methylenebis(2-ethyl-6-methylbenzenamine)",
+  "formula": "C19H26N2",
+  "molgod_url": "https://molgod.org/molecule/19900-72-2/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24939104",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4%2C4%27-Methylenebis%282-ethyl-6-methylbenzenamine%29-3D-molecular-model-engraved-CAS-19900-72-2.stl",
+  "pubchem_cid": 155611,
+  "sha256": "be5f63f791fb14968d8eda2c9ea489fb29a358d0819ebae4b6bef50fd14884ea",
+  "license": "CC-BY-SA-4.0"
+}
