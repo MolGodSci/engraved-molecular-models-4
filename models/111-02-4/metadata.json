@@ -1,0 +1,11 @@
+{
+  "cas": "111-02-4",
+  "name": "Squalene",
+  "formula": "C30H50",
+  "molgod_url": "https://molgod.org/molecule/111-02-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25267281",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ASqualene-3D-molecular-model-engraved-CAS-111-02-4.stl",
+  "pubchem_cid": 638072,
+  "sha256": "c4cdb36eab84816cfef3da658f1973c6d148df953330dc084bb2a6582228718c",
+  "license": "CC-BY-SA-4.0"
+}
