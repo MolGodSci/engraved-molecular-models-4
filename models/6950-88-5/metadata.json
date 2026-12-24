@@ -1,0 +1,11 @@
+{
+  "cas": "6950-88-5",
+  "name": "Morpholine, 4-(3-methoxy-4-nitrophenyl)",
+  "formula": "C11H14N2O4",
+  "molgod_url": "https://molgod.org/molecule/6950-88-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25039268",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AMorpholine%2C_4-%283-methoxy-4-nitrophenyl%29-3D-molecular-model-engraved-CAS-6950-88-5.stl",
+  "pubchem_cid": 81388,
+  "sha256": "c22a91c4a281826d51a0a9fad5c0a2e692610ea951275c0ff33be61288bd7a20",
+  "license": "CC-BY-SA-4.0"
+}

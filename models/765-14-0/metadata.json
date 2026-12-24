@@ -1,0 +1,11 @@
+{
+  "cas": "765-14-0",
+  "name": "Lauryl vinyl ether",
+  "formula": "C14H28O",
+  "molgod_url": "https://molgod.org/molecule/765-14-0/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25156513",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ALauryl_vinyl_ether-3D-molecular-model-engraved-CAS-765-14-0.stl",
+  "pubchem_cid": 69826,
+  "sha256": "e0c4e838eefcac6e153d13f3156963f2ae1862b4d44c13d28ee603e13394b32e",
+  "license": "CC-BY-SA-4.0"
+}
