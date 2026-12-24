@@ -1,0 +1,11 @@
+{
+  "cas": "119-93-7",
+  "name": "O-Tolidine",
+  "formula": "C14H16N2",
+  "molgod_url": "https://molgod.org/molecule/119-93-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25005540",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AO-Tolidine-3D-molecular-model-engraved-CAS-119-93-7.stl",
+  "pubchem_cid": 8413,
+  "sha256": "84134a3b27e1aba892466f16de582c0b85b9f2ace21295d6118e6c38d13d4be4",
+  "license": "CC-BY-SA-4.0"
+}

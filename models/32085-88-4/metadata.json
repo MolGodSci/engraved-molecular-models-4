@@ -1,0 +1,11 @@
+{
+  "cas": "32085-88-4",
+  "name": "3,5-Difluorobenzaldehyde",
+  "formula": "C7H4F2O",
+  "molgod_url": "https://molgod.org/molecule/32085-88-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25005190",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A3%2C5-Difluorobenzaldehyde-3D-molecular-model-engraved-CAS-32085-88-4.stl",
+  "pubchem_cid": 588160,
+  "sha256": "f7cc03c1830b754fc49a0addee987646671570e6102a3c6b7d1e1b31f83a99aa",
+  "license": "CC-BY-SA-4.0"
+}
