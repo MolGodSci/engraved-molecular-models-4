@@ -1,0 +1,11 @@
+{
+  "cas": "2243-42-7",
+  "name": "2-Phenoxybenzoic acid",
+  "formula": "C13H10O3",
+  "molgod_url": "https://molgod.org/molecule/2243-42-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24965712",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-Phenoxybenzoic_acid-3D-molecular-model-engraved-CAS-2243-42-7.stl",
+  "pubchem_cid": 75237,
+  "sha256": "1eac1fce98d98de41edb013c440d4a100c7e9e4b4824e2180c45a2b4bf714dda",
+  "license": "CC-BY-SA-4.0"
+}

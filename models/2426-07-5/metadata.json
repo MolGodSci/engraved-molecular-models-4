@@ -1,0 +1,11 @@
+{
+  "cas": "2426-07-5",
+  "name": "1,2:7,8-Diepoxyoctane",
+  "formula": "C8H14O2",
+  "molgod_url": "https://molgod.org/molecule/2426-07-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24965600",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1%2C27%2C8-Diepoxyoctane-3D-molecular-model-engraved-CAS-2426-07-5.stl",
+  "pubchem_cid": 17048,
+  "sha256": "8d45569a9852602f3f0b48f1d3390a9c244c6622a121c3a730d5d7b692936348",
+  "license": "CC-BY-SA-4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "cas": "287-92-3",
+  "name": "Cyclopentane",
+  "formula": "C5H10",
+  "molgod_url": "https://molgod.org/molecule/287-92-3/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24965690",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ACyclopentane-3D-molecular-model-engraved-CAS-287-92-3.stl",
+  "pubchem_cid": 9253,
+  "sha256": "33c0ada4c8a71db3f7409568ca3c988549f297a5cb1017ae415d625a88bedf83",
+  "license": "CC-BY-SA-4.0"
+}
