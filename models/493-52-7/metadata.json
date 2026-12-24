@@ -1,0 +1,11 @@
+{
+  "cas": "493-52-7",
+  "name": "2-((4-(Dimethylamino)phenyl)diazenyl)benzoic acid",
+  "formula": "C15H15N3O2",
+  "molgod_url": "https://molgod.org/molecule/493-52-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.24965753",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A2-%28%284-%28Dimethylamino%29phenyl%29diazenyl%29benzoic_acid-3D-molecular-model-engraved-CAS-493-52-7.stl",
+  "pubchem_cid": 10303,
+  "sha256": "81b1cb6e76770cbedb7ea58ca5edb51415451a110837836b8c57d5181f6f269e",
+  "license": "CC-BY-SA-4.0"
+}

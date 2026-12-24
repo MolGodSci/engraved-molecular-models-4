@@ -1,0 +1,11 @@
+{
+  "cas": "111109-77-4",
+  "name": "1-Methoxy-3-(3-methoxypropoxy)propane",
+  "formula": "C8H18O3",
+  "molgod_url": "https://molgod.org/molecule/111109-77-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25005312",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Methoxy-3-%283-methoxypropoxy%29propane-3D-molecular-model-engraved-CAS-111109-77-4.stl",
+  "pubchem_cid": 86302,
+  "sha256": "4553b40020c3f86f2edc611f2bc8b014e93f0710ce42cc883d2abc2364d49f2d",
+  "license": "CC-BY-SA-4.0"
+}

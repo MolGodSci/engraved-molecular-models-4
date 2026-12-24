@@ -1,0 +1,11 @@
+{
+  "cas": "1132-68-9",
+  "name": "4-fluoro-L-phenylalanine",
+  "formula": "C9H10FNO2",
+  "molgod_url": "https://molgod.org/molecule/1132-68-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25005447",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-fluoro-L-phenylalanine-3D-molecular-model-engraved-CAS-1132-68-9.stl",
+  "pubchem_cid": 716312,
+  "sha256": "95f06dd97c3f743961df755f7baffb2cbcf4fefe14430dda424c424cbd73d6b6",
+  "license": "CC-BY-SA-4.0"
+}
