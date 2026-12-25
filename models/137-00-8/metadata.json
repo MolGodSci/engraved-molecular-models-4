@@ -1,0 +1,11 @@
+{
+  "cas": "137-00-8",
+  "name": "4-Methyl-5-(2-hydroxyethyl)thiazole",
+  "formula": "C6H9NOS",
+  "molgod_url": "https://molgod.org/molecule/137-00-8/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25519965",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-Methyl-5-%282-hydroxyethyl%29thiazole-3D-molecular-model-engraved-CAS-137-00-8.stl",
+  "pubchem_cid": 1136,
+  "sha256": "cb32f7749f48d12b906f0d779a2331ca37b3521786dfe6e55d4bbfb8ad6215d2",
+  "license": "CC-BY-SA-4.0"
+}

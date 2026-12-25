@@ -1,0 +1,11 @@
+{
+  "cas": "132-54-7",
+  "name": "Phenyl 1-hydroxy-2-naphthoate",
+  "formula": "C17H12O3",
+  "molgod_url": "https://molgod.org/molecule/132-54-7/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25513375",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APhenyl_1-hydroxy-2-naphthoate-3D-molecular-model-engraved-CAS-132-54-7.stl",
+  "pubchem_cid": 67236,
+  "sha256": "8271c82869baabd69196db154aa4395670b942f0d9a37dbc022887558e34884d",
+  "license": "CC-BY-SA-4.0"
+}

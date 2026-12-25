@@ -1,0 +1,11 @@
+{
+  "cas": "127-63-9",
+  "name": "Diphenyl sulfone",
+  "formula": "C12H10O2S",
+  "molgod_url": "https://molgod.org/molecule/127-63-9/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25513365",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADiphenyl_sulfone-3D-molecular-model-engraved-CAS-127-63-9.stl",
+  "pubchem_cid": 31386,
+  "sha256": "4345b391ab841c6dcf47cf9268645b7e57eaf81446c12265026a1e9448c1038f",
+  "license": "CC-BY-SA-4.0"
+}
