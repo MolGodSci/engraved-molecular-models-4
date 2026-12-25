@@ -1,0 +1,11 @@
+{
+  "cas": "15764-24-6",
+  "name": "1-Propanol, 2-(2-ethoxypropoxy)",
+  "formula": "C8H18O3",
+  "molgod_url": "https://molgod.org/molecule/15764-24-6/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25585116",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A1-Propanol%2C_2-%282-ethoxypropoxy%29-3D-molecular-model-engraved-CAS-15764-24-6.stl",
+  "pubchem_cid": 13628003,
+  "sha256": "6b76a39f41f1a0c79f14d75f772105ac881b4548ff8c2ac2e505d9f7a47d1db9",
+  "license": "CC-BY-SA-4.0"
+}

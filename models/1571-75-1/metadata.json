@@ -1,0 +1,11 @@
+{
+  "cas": "1571-75-1",
+  "name": "4,4'-(1-Phenylethylidene)bisphenol",
+  "formula": "C20H18O2",
+  "molgod_url": "https://molgod.org/molecule/1571-75-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25585080",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4%2C4%27-%281-Phenylethylidene%29bisphenol-3D-molecular-model-engraved-CAS-1571-75-1.stl",
+  "pubchem_cid": 623849,
+  "sha256": "ba4fcb5a911db0c8b5f9f903dedf9433e5114f2ad897d69f4e6bac628d9e31cb",
+  "license": "CC-BY-SA-4.0"
+}

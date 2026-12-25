@@ -1,0 +1,11 @@
+{
+  "cas": "158465-13-5",
+  "name": "5,7-Dichlorobenzo[d]thiazol-2-amine",
+  "formula": "C7H4Cl2N2S",
+  "molgod_url": "https://molgod.org/molecule/158465-13-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25585128",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A5%2C7-Dichlorobenzodthiazol-2-amine-3D-molecular-model-engraved-CAS-158465-13-5.stl",
+  "pubchem_cid": 43120177,
+  "sha256": "a421a64b62d1878b887df9bf6e2f39fbe8c1ea87a884298aeae91b49b79155ae",
+  "license": "CC-BY-SA-4.0"
+}
