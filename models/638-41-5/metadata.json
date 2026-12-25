@@ -1,0 +1,11 @@
+{
+  "cas": "638-41-5",
+  "name": "Pentyl chloroformate",
+  "formula": "C6H11ClO2",
+  "molgod_url": "https://molgod.org/molecule/638-41-5/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25266810",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3APentyl_chloroformate-3D-molecular-model-engraved-CAS-638-41-5.stl",
+  "pubchem_cid": 69489,
+  "sha256": "24604e32c6f265a295f77f71391ae46c51c61a3ccdf0390808d2dbdc94f0443b",
+  "license": "CC-BY-SA-4.0"
+}

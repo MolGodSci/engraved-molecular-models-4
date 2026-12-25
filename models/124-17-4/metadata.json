@@ -1,0 +1,11 @@
+{
+  "cas": "124-17-4",
+  "name": "Diethylene glycol monobutyl ether acetate",
+  "formula": "C10H20O4",
+  "molgod_url": "https://molgod.org/molecule/124-17-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25513341",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3ADiethylene_glycol_monobutyl_ether_acetate-3D-molecular-model-engraved-CAS-124-17-4.stl",
+  "pubchem_cid": 31288,
+  "sha256": "9602cc8ad6e1ec660f66622b13c2bdde6a7671ebb16b7e7589613b0127f3711b",
+  "license": "CC-BY-SA-4.0"
+}

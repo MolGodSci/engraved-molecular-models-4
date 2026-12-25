@@ -1,0 +1,11 @@
+{
+  "cas": "119-32-4",
+  "name": "4-Methyl-3-nitroaniline",
+  "formula": "C7H8N2O2",
+  "molgod_url": "https://molgod.org/molecule/119-32-4/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25495481",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3A4-Methyl-3-nitroaniline-3D-molecular-model-engraved-CAS-119-32-4.stl",
+  "pubchem_cid": 8390,
+  "sha256": "c16804f64d2bceaf93bc715573662d75efd1d8639959e981b6739a3b2fe8092d",
+  "license": "CC-BY-SA-4.0"
+}
