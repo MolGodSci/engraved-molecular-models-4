@@ -1,0 +1,11 @@
+{
+  "cas": "1429-50-1",
+  "name": "Ethylenediaminetetra(methylenephosphonic acid)",
+  "formula": "C6H20N2O12P4",
+  "molgod_url": "https://molgod.org/molecule/1429-50-1/",
+  "zenodo_concept_doi": "https://doi.org/10.5281/zenodo.25520346",
+  "commons_url": "https://commons.wikimedia.org/wiki/File%3AEthylenediaminetetra%28methylenephosphonic_acid%29-3D-molecular-model-engraved-CAS-1429-50-1.stl",
+  "pubchem_cid": 15025,
+  "sha256": "6515f0d96ec51d4792fb67dd177608d74ded36192e23a1816cef2e3aaa4e9752",
+  "license": "CC-BY-SA-4.0"
+}
